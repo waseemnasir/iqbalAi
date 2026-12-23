@@ -1,0 +1,8 @@
+# Only what the tests need: conftest.py replaces the AI libraries with stand-ins
+Flask==3.1.0
+Flask-Mail==0.10.0
+python-dotenv==1.0.1
+requests==2.32.3
+httpx==0.28.1
+tenacity==9.0.0
+pytest
